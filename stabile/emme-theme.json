@@ -1,10 +1,11 @@
 {
-	"theme": "emme-theme",
-	"version": "0.8.7",
-	"url": "https://github.com/mmazzottismp/quattroemme",
-	"package": "https://mmazzottismp.github.io/quattroemme-updates/zip/emme-theme-0.8.7.zip",
-	"requires": "6.6",
-	"tested": "7.1",
-	"requires_php": "8.1",
-	"last_updated": "2026-11-22"
+    "theme":  "emme-theme",
+    "version":  "0.8.8",
+    "url":  "https://github.com/mmazzottismp/quattroemme",
+    "package":  "https://mmazzottismp.github.io/quattroemme-updates/zip/emme-theme-0.8.8.zip",
+    "requires":  "6.6",
+    "tested":  "7.1",
+    "requires_php":  "8.1",
+    "last_updated":  "2026-12-10",
+    "firma":  "JSysuwkLI0lv3bV8Kd5U5upXm17Aa5s77zAMJ40968uFHhAA7HI0xrM6hq1VDecFjpCs/bBu2U3y+yIbKriZDA=="
 }
