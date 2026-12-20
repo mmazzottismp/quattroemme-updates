@@ -1,11 +1,11 @@
 {
     "slug":  "emme-blocks",
-    "version":  "0.42.0",
+    "version":  "0.43.0",
     "url":  "https://github.com/mmazzottismp/quattroemme",
-    "package":  "https://mmazzottismp.github.io/quattroemme-updates/zip/emme-blocks-0.42.0.zip",
+    "package":  "https://mmazzottismp.github.io/quattroemme-updates/zip/emme-blocks-0.43.0.zip",
     "requires":  "6.6",
     "tested":  "7.1",
     "requires_php":  "8.1",
-    "last_updated":  "2026-12-10",
-    "firma":  "DeTfC+0b9JaJacWD6A9V33ea34qoQ+Sdaxr/dN+soB6HzZtio/80Mb12fuVcdtYGXiRO2ErsuRXYmaiYXrjUCg=="
+    "last_updated":  "2026-12-20",
+    "firma":  "eVSBDRwxMcnrIwqQfg2pcYJTTFNCfzUqXosziUEhvKTaO0yTn6wC/kJrw97HNUOq3sNYFhf5ZxTXSpgXw7kLCw=="
 }
